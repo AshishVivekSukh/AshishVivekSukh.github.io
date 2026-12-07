@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.toppermode.app",
+    "sha256_cert_fingerprints": ["58:D0:6A:E6:25:96:D6:94:37:4F:94:5C:F1:A1:40:5B:23:FA:40:EB:F3:1F:A0:E7:9E:66:56:67:0B:65:11:8B"]
+  }
+}]
